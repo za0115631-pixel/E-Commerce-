@@ -1,1 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة ملخصات E-Commerce — Mo Rafat</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card-border: #1f2937;
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --warn-bg: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(245, 158, 11, 0.35);
+      --warn-text: #fbbf24;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(180deg, #090d16 0%, var(--bg) 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding: 28px 16px 48px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    header h1 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 12px 16px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      font-size: 0.92rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .lecture-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .lecture-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .lecture-num {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .lecture-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .lecture-file {
+      color: var(--muted);
+      font-size: 0.85rem;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #061220;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-disabled {
+      background: #1f2937;
+      color: #6b7280;
+      pointer-events: none;
+    }
+
+    footer {
+      margin-top: 34px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>ملخصات مادة E-Commerce</h1>
+        <p>جميع ملفات المحاضرات المتاحة بصيغة PDF جاهزة للفتح والتحميل المباشر</p>
+      </div>
+      <div class="badge">إعداد: Mo Rafat</div>
+    </header>
+
+    <div class="notice">
+      ملاحظة: المحاضرة الخامسة غير مرفوعة حالياً، وباقي المحاضرات تعمل مباشرة من المستودع.
+    </div>
+
+    <main class="grid">
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة الأولى</div>
+          <div class="lecture-title">Lecture 1</div>
+          <div class="lecture-file">lec1.pdf</div>
+        </div>
+        <a class="btn" href="lec1.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة الثانية</div>
+          <div class="lecture-title">Lecture 2</div>
+          <div class="lecture-file">lec2.pdf</div>
+        </div>
+        <a class="btn" href="lec2.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة الثالثة</div>
+          <div class="lecture-title">Lecture 3</div>
+          <div class="lecture-file">lec3.pdf</div>
+        </div>
+        <a class="btn" href="lec3.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة الرابعة</div>
+          <div class="lecture-title">Lecture 4</div>
+          <div class="lecture-file">lec4.pdf</div>
+        </div>
+        <a class="btn" href="lec4.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة الخامسة</div>
+          <div class="lecture-title">Lecture 5</div>
+          <div class="lecture-file">غير متوفر حالياً</div>
+        </div>
+        <span class="btn btn-disabled">غير مرفوعة</span>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة السادسة</div>
+          <div class="lecture-title">Lecture 6</div>
+          <div class="lecture-file">lec6.pdf</div>
+        </div>
+        <a class="btn" href="lec6.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة السابعة</div>
+          <div class="lecture-title">Lecture 7</div>
+          <div class="lecture-file">lec7.pdf</div>
+        </div>
+        <a class="btn" href="lec7.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+
+      <article class="lecture-card">
+        <div>
+          <div class="lecture-num">المحاضرة الثامنة</div>
+          <div class="lecture-title">Lecture 8</div>
+          <div class="lecture-file">lec8.pdf</div>
+        </div>
+        <a class="btn" href="lec8.pdf" target="_blank" rel="noopener">فتح الملف (PDF)</a>
+      </article>
+    </main>
+
+    <footer>
+      تم التجهيز بواسطة <strong>Mo Rafat</strong> — مقرر E-Commerce
+    </footer>
+  </div>
+</body>
+</html>
 
