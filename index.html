@@ -13,9 +13,6 @@
       --muted: #9ca3af;
       --accent: #38bdf8;
       --accent-hover: #0ea5e9;
-      --warn-bg: rgba(245, 158, 11, 0.12);
-      --warn-border: rgba(245, 158, 11, 0.35);
-      --warn-text: #fbbf24;
     }
 
     * {
@@ -43,7 +40,7 @@
       border: 1px solid var(--card-border);
       border-radius: 18px;
       padding: 24px;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -70,16 +67,6 @@
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.9rem;
-    }
-
-    .notice {
-      background: var(--warn-bg);
-      border: 1px solid var(--warn-border);
-      color: var(--warn-text);
-      padding: 12px 16px;
-      border-radius: 12px;
-      margin-bottom: 22px;
-      font-size: 0.92rem;
     }
 
     .grid {
@@ -141,12 +128,6 @@
       background: var(--accent-hover);
     }
 
-    .btn-disabled {
-      background: #1f2937;
-      color: #6b7280;
-      pointer-events: none;
-    }
-
     footer {
       margin-top: 34px;
       text-align: center;
@@ -164,14 +145,10 @@
     <header>
       <div>
         <h1>ملخصات مادة E-Commerce</h1>
-        <p>جميع ملفات المحاضرات المتاحة بصيغة PDF جاهزة للفتح والتحميل المباشر</p>
+        <p>جميع ملفات المحاضرات المرفوعة بصيغة PDF جاهزة للفتح المباشر</p>
       </div>
       <div class="badge">إعداد: Mo Rafat</div>
     </header>
-
-    <div class="notice">
-      ملاحظة: المحاضرة الخامسة غير مرفوعة حالياً، وباقي المحاضرات تعمل مباشرة من المستودع.
-    </div>
 
     <main class="grid">
       <article class="lecture-card">
@@ -212,15 +189,6 @@
 
       <article class="lecture-card">
         <div>
-          <div class="lecture-num">المحاضرة الخامسة</div>
-          <div class="lecture-title">Lecture 5</div>
-          <div class="lecture-file">غير متوفر حالياً</div>
-        </div>
-        <span class="btn btn-disabled">غير مرفوعة</span>
-      </article>
-
-      <article class="lecture-card">
-        <div>
           <div class="lecture-num">المحاضرة السادسة</div>
           <div class="lecture-title">Lecture 6</div>
           <div class="lecture-file">lec6.pdf</div>
@@ -253,4 +221,3 @@
   </div>
 </body>
 </html>
-
